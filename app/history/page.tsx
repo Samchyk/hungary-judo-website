@@ -104,30 +104,30 @@ export default function HistoryPage() {
         {/* Hungarian Excellence */}
         <section className="py-16 md:py-24 px-6 bg-muted/30">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Hungarian Judo Excellence</h2>
+            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Magyar judo kiválóság</h2>
             <div className="grid md:grid-cols-2 gap-12">
               <div>
-                <h3 className="text-xl font-semibold text-foreground mb-4">Competitive Legacy</h3>
+                <h3 className="text-xl font-semibold text-foreground mb-4">Versenysport öröksége</h3>
                 <p className="text-foreground/70 leading-relaxed mb-4">
-                  Hungary has produced numerous Olympic medalists and world champions. The Hungarian approach to judo emphasizes systematic training, technical precision, and continuous improvement.
+                  Magyarország számos olimpiai érmest és világbajnokot nevelt ki. A magyar judo megközelítése a rendszerezett edzésre, a technikai pontosságra és a folyamatos fejlődésre helyezi a hangsúlyt.
                 </p>
                 <ul className="space-y-2 text-foreground/70">
-                  <li>• Multiple Olympic gold medalists</li>
-                  <li>• World championship competitors</li>
-                  <li>• Influential judo coaches and theorists</li>
-                  <li>• Strong domestic competition structure</li>
+                  <li>• Több olimpiai aranyérmes</li>
+                  <li>• Világbajnoki versenyzők</li>
+                  <li>• Befolyásos judo edzők és elméleti szakemberek</li>
+                  <li>• Erős hazai versenyszerkezet</li>
                 </ul>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-foreground mb-4">Training Philosophy</h3>
+                <h3 className="text-xl font-semibold text-foreground mb-4">Edzésfilozófia</h3>
                 <p className="text-foreground/70 leading-relaxed mb-4">
-                  Hungarian judo clubs are known for rigorous training programs, excellent coaching, and a culture of mutual improvement. The emphasis remains on both technical mastery and personal development.
+                  A magyar judo klubok szigorú edzésprogramjaikról, kiváló edzői munkájukról és a kölcsönös fejlődés kultúrájáról ismertek. A hangsúly egyaránt a technikai mesterségbeli tudáson és a személyes fejlődésen marad.
                 </p>
                 <ul className="space-y-2 text-foreground/70">
-                  <li>• Systematic progression through belt ranks</li>
-                  <li>• Community-focused training</li>
-                  <li>• Balance of sport and traditional values</li>
-                  <li>• Mentorship and knowledge transfer</li>
+                  <li>• Rendszerezett előrehaladás az övfokozatokon</li>
+                  <li>• Közösségközpontú edzés</li>
+                  <li>• A sport és a hagyományos értékek egyensúlya</li>
+                  <li>• Mentorálás és tudásátadás</li>
                 </ul>
               </div>
             </div>
@@ -137,28 +137,28 @@ export default function HistoryPage() {
         {/* Key Figures */}
         <section className="py-16 md:py-24 px-6">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Influential Figures in Judo</h2>
+            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">A judo befolyásos alakjai</h2>
             <div className="grid md:grid-cols-2 gap-8">
               {[
                 {
                   name: 'Jigoro Kano',
-                  role: 'Founder of Modern Judo',
-                  contribution: 'Created judo as a martial art emphasizing safety, efficiency, and mutual benefit. His vision transformed jujutsu into a modern discipline.',
+                  role: 'A modern judo megalapítója',
+                  contribution: 'Megalkotta a judot mint a biztonságot, hatékonyságot és kölcsönös hasznot hangsúlyozó harcművészetet. Víziója a jujutsut modern fegyelemmé alakította át.',
                 },
                 {
-                  name: 'Olympic Pioneers',
-                  role: 'Hungarian Champions',
-                  contribution: 'Hungarian judokas who brought the sport to world attention through Olympic competition, establishing the nation as a judo powerhouse.',
+                  name: 'Olimpiai úttörők',
+                  role: 'Magyar bajnokok',
+                  contribution: 'Magyar judokák, akik az olimpiai versenyek révén a sport világszintű figyelmét hívták fel, és nemzetünket judo-nagyhatalommá tették.',
                 },
                 {
-                  name: 'Female Pioneers',
-                  role: 'Women in Judo',
-                  contribution: 'Paved the way for gender equality in judo, proving that women could compete at the highest levels and inspiring generations.',
+                  name: 'Női úttörők',
+                  role: 'Nők a judoban',
+                  contribution: 'Utat törtek a nemek közötti egyenlőség előtt a judoban, bizonyítva, hogy a nők is versenyezhetnek a legmagasabb szinten, és generációkat inspiráltak.',
                 },
                 {
-                  name: 'Modern Coaches',
-                  role: 'Knowledge Keepers',
-                  contribution: 'Preserve traditional judo principles while adapting training methods to modern sport demands and athlete development.',
+                  name: 'Modern edzők',
+                  role: 'A tudás őrzői',
+                  contribution: 'Megőrzik a hagyományos judo alapelveket, miközben az edzési módszereket a modern sport követelményeihez és a sportolók fejlődéséhez igazítják.',
                 },
               ].map((figure, idx) => (
                 <div key={idx} className="p-6 bg-background border border-border hover:border-primary transition-colors">
@@ -174,15 +174,15 @@ export default function HistoryPage() {
         {/* CTA */}
         <section className="py-16 md:py-20 px-6 bg-primary text-primary-foreground">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-serif font-bold mb-4">Discover More</h2>
+            <h2 className="text-3xl font-serif font-bold mb-4">Fedezz fel többet</h2>
             <p className="mb-8 opacity-90">
-              Read our blog articles for deeper stories about judo history, champions, and cultural significance.
+              Olvasd el blogcikkeinket a judo történetéről, bajnokairól és kulturális jelentőségéről szóló mélyebb történetekért.
             </p>
             <Link
               href="/blog?filter=History"
               className="inline-block px-8 py-3 bg-primary-foreground text-primary font-semibold hover:opacity-90 transition-opacity"
             >
-              History Articles
+              Történelmi cikkek
             </Link>
           </div>
         </section>

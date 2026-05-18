@@ -34,7 +34,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
               href="/blog"
               className="text-primary hover:text-primary/80 transition-colors text-sm font-medium mb-6 inline-block"
             >
-              ← Back to Blog
+              ← Vissza a bloghoz
             </Link>
             <span className="inline-block px-3 py-1 text-xs font-semibold text-primary bg-primary/10 mb-4">
               {post.category}
@@ -87,7 +87,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {relatedPosts.length > 0 && (
           <section className="py-16 md:py-24 px-6 bg-muted/30">
             <div className="max-w-4xl mx-auto">
-              <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Related Articles</h2>
+              <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Kapcsolódó cikkek</h2>
               <div className="grid md:grid-cols-3 gap-6">
                 {relatedPosts.map((relatedPost) => (
                   <Link
@@ -105,7 +105,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                       {relatedPost.excerpt}
                     </p>
                     <span className="text-primary text-sm font-medium group-hover:translate-x-1 transition-transform inline-block">
-                      Read →
+                      Olvasás →
                     </span>
                   </Link>
                 ))}
@@ -117,15 +117,15 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         {/* CTA Section */}
         <section className="py-16 md:py-20 px-6 bg-primary text-primary-foreground">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-serif font-bold mb-4">Explore More</h2>
+            <h2 className="text-3xl font-serif font-bold mb-4">Fedezz fel többet</h2>
             <p className="mb-8 opacity-90">
-              Discover more articles on techniques, philosophy, and the world of judo.
+              Találj további cikkeket a technikákról, filozófiáról és a judo világáról.
             </p>
             <Link
               href="/blog"
               className="inline-block px-8 py-3 bg-primary-foreground text-primary font-semibold hover:opacity-90 transition-opacity"
             >
-              View All Articles
+              Összes cikk megtekintése
             </Link>
           </div>
         </section>

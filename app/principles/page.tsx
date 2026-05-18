@@ -10,9 +10,9 @@ export default function PrinciplesPage() {
         {/* Hero Section */}
         <section className="py-16 md:py-24 px-6 bg-gradient-to-br from-background via-secondary to-background">
           <div className="max-w-4xl mx-auto">
-            <h1 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4">Judo Principles</h1>
+            <h1 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4">Judo Alapelvek</h1>
             <p className="text-lg text-foreground/70 leading-relaxed">
-              Judo is built on timeless principles that extend far beyond the mat. These principles guide practitioners' actions, shape character, and foster community.
+              A judo időtlen alapelvekre épül, amelyek messze túlmutatnak a tatamin. Ezek az alapelvek vezérlik a gyakorlók tetteit, formálják a jellemet és erősítik a közösséget.
             </p>
           </div>
         </section>
@@ -23,123 +23,123 @@ export default function PrinciplesPage() {
             <div className="space-y-16">
               {[
                 {
-                  title: 'Mutual Benefit and Prosperity',
+                  title: 'Kölcsönös haszon és jólét',
                   description: 'Jita Kyoei',
                   image: '/images/principles-mutual.jpg',
-                  content: `The fundamental philosophy of judo. Training partners work together, each helping the other improve. Victory comes through cooperation, not domination.
-                  
-In practice, this means:
-• Helping training partners master techniques
-• Sharing knowledge without reservation
-• Understanding that your training partner's success benefits you
-• Creating a supportive community where everyone thrives
+                  content: `A judo alapvető filozófiája. Az edzőtársak együttműködnek, mindegyikük segíti a másikat a fejlődésben. A győzelem az együttműködésből, nem a dominanciából fakad.
 
-This principle transforms the dojo from a competitive arena into a place of mutual growth and collective improvement.`,
+A gyakorlatban ez a következőket jelenti:
+• Az edzőtársak segítése a technikák elsajátításában
+• A tudás fenntartások nélküli megosztása
+• Annak megértése, hogy az edzőtársad sikere a te hasznodra is válik
+• Olyan támogató közösség létrehozása, ahol mindenki gyarapodik
+
+Ez az alapelv a dojot versengő arénából a kölcsönös növekedés és a közös fejlődés helyévé alakítja át.`,
                 },
                 {
-                  title: 'Maximum Efficiency, Minimum Effort',
+                  title: 'Maximális hatékonyság, minimális erőfeszítés',
                   description: 'Seiryoku Zenyo',
                   image: '/images/principles-efficiency.jpg',
-                  content: `The principle that drives technical excellence. Rather than relying on strength, judo emphasizes proper technique, timing, and leverage.
-                  
-In practice, this means:
-• Using an opponent's momentum against them
-• Positioning your body efficiently
-• Understanding biomechanics over raw power
-• Finding the path of least resistance
-• Developing skill that transcends physical limitations
+                  content: `A technikai kiválóságot vezérlő alapelv. Az erőre való támaszkodás helyett a judo a helyes technikára, az időzítésre és az erőkarra helyezi a hangsúlyt.
 
-This principle democratizes judo—anyone can succeed through proper technique, regardless of size or strength.`,
+A gyakorlatban ez a következőket jelenti:
+• Az ellenfél lendületének felhasználása ellene
+• A test hatékony elhelyezése
+• A biomechanika megértése a nyers erő helyett
+• A legkisebb ellenállás útjának megtalálása
+• Olyan készség fejlesztése, amely meghaladja a fizikai korlátokat
+
+Ez az alapelv demokratizálja a judot – bárki sikeres lehet a megfelelő technikával, mérettől vagy erőtől függetlenül.`,
                 },
                 {
-                  title: 'Respect and Courtesy',
+                  title: 'Tisztelet és udvariasság',
                   description: 'Rei',
                   image: '/images/principles-respect.jpg',
-                  content: `Central to judo culture. The bow acknowledges the value of your training partner and the opportunity to learn.
-                  
-In practice, this means:
-• Bowing before and after practice
-• Listening to instructors with full attention
-• Thanking your training partners
-• Honoring the traditions of the art
-• Treating opponents with dignity
+                  content: `A judo kultúrájának központi eleme. A meghajlás elismeri az edzőtársad értékét és a tanulás lehetőségét.
 
-Respect creates the psychological safety necessary for practitioners to take risks, try new techniques, and grow.`,
+A gyakorlatban ez a következőket jelenti:
+• Meghajlás a gyakorlás előtt és után
+• Az oktatók figyelmes meghallgatása
+• Az edzőtársak megköszönése
+• A művészet hagyományainak tisztelete
+• Az ellenfelek méltóságteljes kezelése
+
+A tisztelet megteremti azt a pszichológiai biztonságot, amely szükséges ahhoz, hogy a gyakorlók kockázatokat vállaljanak, új technikákat próbáljanak ki és fejlődjenek.`,
                 },
                 {
-                  title: 'Discipline and Perseverance',
+                  title: 'Fegyelem és kitartás',
                   description: 'Kinben',
                   image: '/images/principles-discipline.jpg',
-                  content: `The character development that comes through consistent practice. Judo builds discipline through repetition, challenge, and the pursuit of mastery.
-                  
-In practice, this means:
-• Showing up for training regularly
-• Pushing through discomfort
-• Practicing techniques thousands of times
-• Learning from failures
-• Maintaining high standards
+                  content: `A jellemfejlődés, amely a következetes gyakorlás révén jön létre. A judo a fegyelmet az ismétlés, a kihívás és a mesteri tudás megszerzése iránti törekvés révén építi fel.
 
-True mastery requires years of disciplined practice. This teaches lessons about commitment and long-term thinking applicable to all areas of life.`,
+A gyakorlatban ez a következőket jelenti:
+• Rendszeres megjelenés az edzéseken
+• A kényelmetlenség leküzdése
+• A technikák ezerszeres gyakorlása
+• Tanulás a kudarcokból
+• A magas mércék fenntartása
+
+Az igazi mesterségbeli tudás évek fegyelmezett gyakorlását igényli. Ez olyan leckéket tanít az elkötelezettségről és a hosszú távú gondolkodásról, amelyek az élet minden területén alkalmazhatók.`,
                 },
                 {
-                  title: 'Continuous Improvement',
+                  title: 'Folyamatos fejlődés',
                   description: 'Kaizen',
                   image: '/images/principles-improvement.jpg',
-                  content: `The journey, not the destination, is what matters. Judo practitioners are never "finished"—there is always something new to learn or refine.
-                  
-In practice, this means:
-• Analyzing your performance critically
-• Learning from more experienced practitioners
-• Experimenting with new techniques and approaches
-• Embracing mistakes as learning opportunities
-• Setting new goals as you achieve current ones
+                  content: `Az út számít, nem a cél. A judo gyakorlók sosem „készülnek el" – mindig van valami új, amit meg lehet tanulni vagy finomítani.
 
-This mindset prevents complacency and keeps practitioners engaged throughout their lives.`,
+A gyakorlatban ez a következőket jelenti:
+• A teljesítményed kritikus elemzése
+• Tanulás tapasztaltabb gyakorlóktól
+• Új technikákkal és megközelítésekkel való kísérletezés
+• A hibák tanulási lehetőségként való elfogadása
+• Új célok kitűzése a jelenlegiek elérésekor
+
+Ez a gondolkodásmód megelőzi az önelégültséget, és életük végéig elkötelezetten tartja a gyakorlókat.`,
                 },
                 {
-                  title: 'Self-Control and Mental Strength',
+                  title: 'Önkontroll és mentális erő',
                   description: 'Seishin',
                   image: '/images/conditioning-unique.jpg',
-                  content: `Judo develops mental toughness and emotional regulation. Through facing challenges and overcoming fears, practitioners build psychological resilience.
-                  
-In practice, this means:
-• Managing fear during challenging training
-• Maintaining composure in competition
-• Controlling emotions and reactions
-• Bouncing back from defeat
-• Making sound decisions under pressure
+                  content: `A judo mentális szívósságot és érzelmi szabályozást fejleszt. A kihívásokkal való szembenézés és a félelmek leküzdése révén a gyakorlók pszichológiai rugalmasságot építenek fel.
 
-Mental strength developed on the mat transfers to life challenges beyond judo.`,
+A gyakorlatban ez a következőket jelenti:
+• A félelem kezelése a kihívást jelentő edzések során
+• A higgadtság megőrzése a versenyen
+• Az érzelmek és reakciók irányítása
+• Visszatérés a vereség után
+• Megalapozott döntések meghozatala nyomás alatt
+
+A tatamin kifejlesztett mentális erő átültethető a judón túli élethelyzetekre.`,
                 },
                 {
-                  title: 'Community and Belonging',
+                  title: 'Közösség és összetartozás',
                   description: 'Kyodo',
                   image: '/images/principles-community.jpg',
-                  content: `Judo creates strong community bonds. The dojo is a family where people from diverse backgrounds unite around shared values and goals.
-                  
-In practice, this means:
-• Supporting fellow judokas
-• Celebrating victories together
-• Offering encouragement during struggles
-• Teaching newer students
-• Maintaining traditions and rituals
+                  content: `A judo erős közösségi kötelékeket hoz létre. A dojo egy család, ahol különböző hátterű emberek a közös értékek és célok köré egyesülnek.
 
-Strong community creates environments where people feel valued and motivated to continue their judo journey.`,
+A gyakorlatban ez a következőket jelenti:
+• A judotársak támogatása
+• A győzelmek közös megünneplése
+• Bátorítás nyújtása a nehézségek során
+• Az újabb tanulók tanítása
+• A hagyományok és rituálék fenntartása
+
+Az erős közösség olyan környezetet teremt, ahol az emberek értékesnek érzik magukat, és motiváltak a judo útjuk folytatására.`,
                 },
                 {
-                  title: 'Humility Before Nature and Others',
+                  title: 'Alázat a természet és mások előtt',
                   description: 'Yawara',
                   image: '/images/kids-judo-article.jpg',
-                  content: `Understanding the limitations of technique and accepting that mastery is endless. True strength comes from humility, not arrogance.
-                  
-In practice, this means:
-• Acknowledging superior opponents
-• Learning from everyone, regardless of rank
-• Avoiding overconfidence
-• Helping others improve
-• Recognizing that judo is bigger than any individual
+                  content: `A technika korlátainak megértése és annak elfogadása, hogy a mesterségbeli tudás végtelen. Az igazi erő az alázatból, nem az arroganciából fakad.
 
-This humility prevents ego from interfering with learning and keeps practitioners grounded in judo's core values.`,
+A gyakorlatban ez a következőket jelenti:
+• A jobb ellenfelek elismerése
+• Tanulás mindenkitől, rangtól függetlenül
+• A túlzott önbizalom elkerülése
+• Mások segítése a fejlődésben
+• Annak felismerése, hogy a judo nagyobb bármelyik egyénnél
+
+Ez az alázat megakadályozza, hogy az ego beleavatkozzon a tanulásba, és a gyakorlókat a judo alapvető értékeiben tartja.`,
                 },
               ].map((principle, idx) => (
                 <div key={idx} className="pb-12 border-b border-border last:border-0">
@@ -177,27 +177,27 @@ This humility prevents ego from interfering with learning and keeps practitioner
         {/* Living the Principles */}
         <section className="py-16 md:py-24 px-6 bg-muted/30">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Living the Principles</h2>
+            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Az alapelvek megélése</h2>
             <p className="text-lg text-foreground/70 leading-relaxed mb-8">
-              The principles of judo extend far beyond the mat. They provide a framework for ethical living, personal development, and positive contribution to society.
+              A judo alapelvei messze túlmutatnak a tatamin. Keretet biztosítanak az etikus élethez, a személyes fejlődéshez és a társadalomhoz való pozitív hozzájáruláshoz.
             </p>
             <div className="grid md:grid-cols-2 gap-8">
               {[
                 {
-                  context: 'In Education',
-                  description: 'Judo teaches discipline, respect for authority, and the value of hard work—qualities essential for academic success.',
+                  context: 'Az oktatásban',
+                  description: 'A judo fegyelemre, a tekintély tiszteletére és a kemény munka értékére tanít – olyan tulajdonságokra, amelyek elengedhetetlenek a tanulmányi sikerhez.',
                 },
                 {
-                  context: 'In Work',
-                  description: 'The principles of efficiency, continuous improvement, and teamwork translate directly to professional excellence.',
+                  context: 'A munkában',
+                  description: 'A hatékonyság, a folyamatos fejlődés és a csapatmunka alapelvei közvetlenül átültethetők a szakmai kiválóságra.',
                 },
                 {
-                  context: 'In Relationships',
-                  description: 'Respect, mutual benefit, and community values create stronger, healthier personal and family relationships.',
+                  context: 'A kapcsolatokban',
+                  description: 'A tisztelet, a kölcsönös haszon és a közösségi értékek erősebb, egészségesebb személyes és családi kapcsolatokat hoznak létre.',
                 },
                 {
-                  context: 'In Society',
-                  description: 'When many people embrace these principles, communities become more cooperative, supportive, and harmonious.',
+                  context: 'A társadalomban',
+                  description: 'Amikor sokan elfogadják ezeket az alapelveket, a közösségek együttműködőbbé, támogatóbbá és harmonikusabbá válnak.',
                 },
               ].map((item, idx) => (
                 <div key={idx} className="p-6 bg-background border border-border">
@@ -212,15 +212,15 @@ This humility prevents ego from interfering with learning and keeps practitioner
         {/* CTA */}
         <section className="py-16 md:py-20 px-6 bg-primary text-primary-foreground">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-serif font-bold mb-4">Begin Your Journey</h2>
+            <h2 className="text-3xl font-serif font-bold mb-4">Kezdd el az utadat</h2>
             <p className="mb-8 opacity-90">
-              Ready to experience these principles firsthand? Join our community and start your judo practice today.
+              Készen állsz, hogy első kézből megtapasztald ezeket az alapelveket? Csatlakozz közösségünkhöz és kezdd el a judo gyakorlást még ma.
             </p>
             <a
               href="/about"
               className="inline-block px-8 py-3 bg-primary-foreground text-primary font-semibold hover:opacity-90 transition-opacity"
             >
-              Get Started
+              Kezdd el
             </a>
           </div>
         </section>

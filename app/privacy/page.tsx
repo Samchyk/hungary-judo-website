@@ -9,7 +9,7 @@ export default function PrivacyPage() {
 
   useEffect(() => {
     const today = new Date()
-    const formatted = today.toLocaleDateString('en-US', {
+    const formatted = today.toLocaleDateString('hu-HU', {
       year: 'numeric',
       month: 'long',
       day: 'numeric'
@@ -32,57 +32,57 @@ export default function PrivacyPage() {
         {/* Content */}
         <section className="py-16 md:py-24 px-6">
           <div className="max-w-3xl mx-auto prose prose-lg max-w-none text-foreground/90 space-y-8">
-            
+
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Introduction</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Bevezetés</h2>
               <p className="leading-relaxed">
-                HungaryCselgancs (&quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates the HungaryCselgancs website. This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Service and the choices you have associated with that data.
+                A HungaryCselgancs (a továbbiakban „mi&quot;, „minket&quot; vagy „miénk&quot;) üzemelteti a HungaryCselgancs weboldalt. Ez az oldal tájékoztatást nyújt a személyes adatok gyűjtésével, használatával és nyilvánosságra hozatalával kapcsolatos szabályainkról, amikor a Szolgáltatásunkat használod, valamint az adatokkal kapcsolatos választási lehetőségeidről.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Information Collection and Use</h2>
-              <p className="leading-relaxed mb-4">We collect several different types of information for various purposes to provide and improve our Service to you.</p>
-              
-              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Types of Data Collected</h3>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Információgyűjtés és felhasználás</h2>
+              <p className="leading-relaxed mb-4">Többféle információt gyűjtünk különböző célokból, hogy biztosítsuk és javítsuk a Szolgáltatásunkat számodra.</p>
+
+              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Az adatok típusai</h3>
               <ul className="space-y-3 text-foreground/80">
-                <li><strong>Personal Data:</strong> When you contact us through the form on our website, we collect your name, email address, and message content. This information is used solely to respond to your inquiry.</li>
-                <li><strong>Cookie Data:</strong> We use cookies to track your preferences regarding cookie consent. You can instruct your browser to refuse cookies or alert you when cookies are being sent.</li>
-                <li><strong>Usage Data:</strong> We may collect information about how you access and use the Service, including the IP address, browser type and version, and pages visited.</li>
+                <li><strong>Személyes adatok:</strong> Amikor a weboldalunkon található űrlapon keresztül kapcsolatba lépsz velünk, gyűjtjük a neved, e-mail címed és az üzeneted tartalmát. Ezt az információt kizárólag a megkeresésed megválaszolására használjuk.</li>
+                <li><strong>Süti adatok:</strong> Sütiket használunk a süti hozzájárulással kapcsolatos preferenciáid nyomon követésére. Beállíthatod a böngésződet úgy, hogy elutasítsa a sütiket, vagy figyelmeztessen, amikor sütiket küldenek.</li>
+                <li><strong>Használati adatok:</strong> Gyűjthetünk információkat arról, hogyan éred el és használod a Szolgáltatást, beleértve az IP-címet, a böngésző típusát és verzióját, valamint a meglátogatott oldalakat.</li>
               </ul>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Use of Data</h2>
-              <p className="leading-relaxed mb-4">HungaryCselgancs uses the collected data for various purposes:</p>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Az adatok felhasználása</h2>
+              <p className="leading-relaxed mb-4">A HungaryCselgancs a gyűjtött adatokat különböző célokra használja:</p>
               <ul className="space-y-2 text-foreground/80">
-                <li>To provide and maintain the Service</li>
-                <li>To notify you about changes to our Service</li>
-                <li>To allow you to participate in interactive features of our Service</li>
-                <li>To provide customer support</li>
-                <li>To gather analysis or valuable information so that we can improve our Service</li>
-                <li>To monitor the usage of our Service</li>
+                <li>A Szolgáltatás biztosítására és fenntartására</li>
+                <li>A Szolgáltatásunk változásairól való tájékoztatásra</li>
+                <li>Annak lehetővé tételére, hogy részt vehess a Szolgáltatásunk interaktív funkcióiban</li>
+                <li>Ügyfélszolgálat biztosítására</li>
+                <li>Elemzések vagy értékes információk gyűjtésére, hogy javíthassuk a Szolgáltatásunkat</li>
+                <li>A Szolgáltatásunk használatának nyomon követésére</li>
               </ul>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Security of Data</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Az adatok biztonsága</h2>
               <p className="leading-relaxed">
-                The security of your data is important to us but remember that no method of transmission over the Internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your Personal Data, we cannot guarantee its absolute security.
+                Az adataid biztonsága fontos számunkra, de ne feledd, hogy az interneten történő átvitel egyetlen módszere és az elektronikus tárolás egyetlen módszere sem 100%-osan biztonságos. Bár törekszünk arra, hogy kereskedelmi szempontból elfogadható eszközöket használjunk a személyes adataid védelmére, abszolút biztonságukat nem tudjuk garantálni.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Changes to This Privacy Policy</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">A jelen Adatvédelmi Nyilatkozat módosításai</h2>
               <p className="leading-relaxed">
-                We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the &quot;Last updated&quot; date at the top of this Privacy Policy.
+                Időről időre frissíthetjük az Adatvédelmi Nyilatkozatunkat. A változásokról értesítünk az új Adatvédelmi Nyilatkozat ezen az oldalon való közzétételével, valamint az „Utolsó frissítés&quot; dátum jelen Adatvédelmi Nyilatkozat tetején történő frissítésével.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Contact Us</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Kapcsolat</h2>
               <p className="leading-relaxed">
-                If you have any questions about this Privacy Policy, please contact us through the contact form on our website or visit our About page.
+                Ha kérdéseid vannak a jelen Adatvédelmi Nyilatkozattal kapcsolatban, kérjük, lépj kapcsolatba velünk a weboldalunkon található kapcsolatfelvételi űrlapon, vagy látogasd meg a Rólunk oldalunkat.
               </p>
             </div>
           </div>

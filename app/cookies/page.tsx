@@ -9,7 +9,7 @@ export default function CookiesPage() {
 
   useEffect(() => {
     const today = new Date()
-    const formatted = today.toLocaleDateString('en-US', {
+    const formatted = today.toLocaleDateString('hu-HU', {
       year: 'numeric',
       month: 'long',
       day: 'numeric'
@@ -24,82 +24,82 @@ export default function CookiesPage() {
         {/* Hero Section */}
         <section className="py-12 md:py-16 px-6 bg-gradient-to-br from-background via-secondary to-background border-b border-border">
           <div className="max-w-4xl mx-auto">
-            <h1 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4">Cookie Policy</h1>
-            <p className="text-foreground/70">Last updated: {lastUpdated}</p>
+            <h1 className="text-4xl md:text-5xl font-serif font-bold text-foreground mb-4">Süti Szabályzat</h1>
+            <p className="text-foreground/70">Utolsó frissítés: {lastUpdated}</p>
           </div>
         </section>
 
         {/* Content */}
         <section className="py-16 md:py-24 px-6">
           <div className="max-w-3xl mx-auto prose prose-lg max-w-none text-foreground/90 space-y-8">
-            
+
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">What Are Cookies?</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Mik azok a sütik?</h2>
               <p className="leading-relaxed">
-                Cookies are small pieces of text stored on your browser or device. They allow websites to remember information about your visit, such as your preferences and settings. Cookies are commonly used to enhance user experience and collect website analytics.
+                A sütik kis szöveges adatok, amelyeket a böngésződ vagy az eszközöd tárol. Lehetővé teszik a weboldalak számára, hogy információkat őrizzenek meg a látogatásodról, például a preferenciáidról és beállításaidról. A sütiket általában a felhasználói élmény javítására és a webhely analitikai adatainak gyűjtésére használják.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">How We Use Cookies</h2>
-              <p className="leading-relaxed mb-4">HungaryCselgancs uses cookies for the following purposes:</p>
-              
-              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Essential Cookies</h3>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Hogyan használjuk a sütiket</h2>
+              <p className="leading-relaxed mb-4">A HungaryCselgancs a következő célokra használ sütiket:</p>
+
+              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Alapvető sütik</h3>
               <p className="leading-relaxed text-foreground/80 mb-3">
-                These cookies are necessary for the website to function properly. They help remember your cookie consent preference so that you are not presented with the cookie banner on every visit.
+                Ezek a sütik szükségesek a weboldal megfelelő működéséhez. Segítenek megjegyezni a süti hozzájárulási beállításodat, így nem jelenik meg a süti banner minden látogatásnál.
               </p>
 
-              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Preference Cookies</h3>
+              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Beállítási sütik</h3>
               <p className="leading-relaxed text-foreground/80 mb-3">
-                These cookies store information about your preferences on our website, allowing us to tailor your experience on subsequent visits.
+                Ezek a sütik a weboldalunkkal kapcsolatos preferenciáidról tárolnak információt, lehetővé téve, hogy a következő látogatásaid során személyre szabjuk az élményt.
               </p>
 
-              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Analytics Cookies</h3>
+              <h3 className="text-xl font-semibold text-foreground mt-6 mb-3">Analitikai sütik</h3>
               <p className="leading-relaxed text-foreground/80">
-                With your consent, we may use analytics cookies to understand how visitors use our website. This information helps us improve our content and user experience.
+                A hozzájárulásoddal analitikai sütiket használhatunk annak megértésére, hogyan használják a látogatók a weboldalunkat. Ez az információ segít fejleszteni a tartalmunkat és a felhasználói élményt.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Your Cookie Choices</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">A süti választásaid</h2>
               <p className="leading-relaxed mb-4">
-                You have the right to accept or reject cookies. When you first visit our site, we present you with a cookie consent banner. You can:
+                Jogod van elfogadni vagy elutasítani a sütiket. Amikor először látogatod meg az oldalunkat, egy süti hozzájárulási bannert jelenítünk meg. A következőket teheted:
               </p>
               <ul className="space-y-2 text-foreground/80 mb-4">
-                <li><strong>Accept All Cookies:</strong> Click &quot;Accept&quot; to allow all cookie types for an enhanced experience.</li>
-                <li><strong>Reject All Cookies:</strong> Click &quot;Deny&quot; to reject non-essential cookies.</li>
-                <li><strong>Browser Settings:</strong> You can also adjust your browser settings to control how cookies are handled.</li>
+                <li><strong>Összes süti elfogadása:</strong> Kattints az „Elfogadás&quot; gombra, hogy minden süti típust engedélyezz a jobb felhasználói élmény érdekében.</li>
+                <li><strong>Összes süti elutasítása:</strong> Kattints az „Elutasítás&quot; gombra a nem alapvető sütik elutasításához.</li>
+                <li><strong>Böngésző beállítások:</strong> A böngésződ beállításait is módosíthatod a sütik kezelésének szabályozásához.</li>
               </ul>
               <p className="leading-relaxed text-foreground/80">
-                Please note that rejecting cookies may affect the functionality and appearance of our website.
+                Felhívjuk a figyelmedet, hogy a sütik elutasítása befolyásolhatja a weboldalunk működését és megjelenését.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Disabling Cookies</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Sütik letiltása</h2>
               <p className="leading-relaxed">
-                Most web browsers allow you to control cookies through their settings. You can usually find these settings in your browser&apos;s preferences or privacy section. The process varies depending on which browser you use. If you choose to disable cookies, some features of our website may not work as intended.
+                A legtöbb webböngésző lehetővé teszi a sütik kezelését a beállításokon keresztül. Ezeket a beállításokat általában a böngésző preferenciáiban vagy adatvédelmi részében találhatod meg. A folyamat attól függ, melyik böngészőt használod. Ha úgy döntesz, hogy letiltod a sütiket, weboldalunk egyes funkciói nem működhetnek megfelelően.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Third-Party Cookies</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Harmadik féltől származó sütik</h2>
               <p className="leading-relaxed">
-                We do not share cookie data with third parties for marketing purposes. Our website does not currently use third-party cookies for tracking or advertising.
+                Nem osztunk meg sütiadatokat harmadik felekkel marketing célokra. Weboldalunk jelenleg nem használ harmadik féltől származó sütiket nyomon követésre vagy reklámozásra.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Updates to This Policy</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">A szabályzat frissítései</h2>
               <p className="leading-relaxed">
-                We may update this Cookie Policy periodically to reflect changes in our practices or for other operational, legal, or regulatory reasons. The &quot;Last updated&quot; date indicates when this policy was last modified.
+                Időről időre frissíthetjük ezt a Süti Szabályzatot, hogy tükrözze a gyakorlatunkban bekövetkező változásokat, illetve egyéb működési, jogi vagy szabályozási okokból. Az „Utolsó frissítés&quot; dátum jelzi, mikor módosították utoljára ezt a szabályzatot.
               </p>
             </div>
 
             <div>
-              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Contact Us</h2>
+              <h2 className="text-2xl font-serif font-bold text-foreground mb-4">Kapcsolat</h2>
               <p className="leading-relaxed">
-                If you have questions about our use of cookies, please contact us through the contact form on our website or visit our About page.
+                Ha kérdéseid vannak a sütik használatával kapcsolatban, kérjük, lépj kapcsolatba velünk a weboldalunkon található kapcsolatfelvételi űrlapon, vagy látogasd meg a Rólunk oldalunkat.
               </p>
             </div>
           </div>

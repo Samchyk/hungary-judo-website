@@ -27,27 +27,24 @@ export default function AboutPage() {
     e.preventDefault()
     setError('')
 
-    // Validation
     if (!formData.name || !formData.email || !formData.subject || !formData.message) {
-      setError('Please fill in all fields')
+      setError('Kérjük, töltsd ki az összes mezőt')
       return
     }
 
     if (!formData.email.includes('@')) {
-      setError('Please enter a valid email address')
+      setError('Kérjük, adj meg egy érvényes e-mail címet')
       return
     }
 
-    // Simulate submission
     try {
       await new Promise(resolve => setTimeout(resolve, 500))
       setSubmitted(true)
       setFormData({ name: '', email: '', subject: '', message: '' })
-      
-      // Reset success message after 5 seconds
+
       setTimeout(() => setSubmitted(false), 5000)
     } catch (err) {
-      setError('An error occurred. Please try again.')
+      setError('Hiba történt. Kérjük, próbáld újra.')
     }
   }
 
@@ -59,7 +56,7 @@ export default function AboutPage() {
         <section className="py-16 md:py-24 px-6 relative h-96 md:h-80 overflow-hidden">
           <Image
             src="/images/about-banner.jpg"
-            alt="Judo training community"
+            alt="Judo edzőközösség"
             fill
             className="absolute inset-0 w-full h-full object-cover"
           />
@@ -76,20 +73,20 @@ export default function AboutPage() {
         <section className="py-16 md:py-24 px-6">
           <div className="max-w-4xl mx-auto grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <h2 className="text-3xl font-serif font-bold text-foreground mb-6">Our Mission</h2>
+              <h2 className="text-3xl font-serif font-bold text-foreground mb-6">Küldetésünk</h2>
               <p className="text-foreground/70 leading-relaxed mb-6">
-                HungaryCselgancs exists to preserve and promote the traditions of judo while making this martial art accessible to everyone. We believe that through judo, people develop discipline, respect, and the confidence to overcome challenges.
+                A HungaryCselgancs azért létezik, hogy megőrizze és népszerűsítse a judo hagyományait, miközben ezt a harcművészetet mindenki számára elérhetővé teszi. Hisszük, hogy a judo révén az emberek kifejlesztik a fegyelmet, a tiszteletet és az önbizalmat a kihívások leküzdéséhez.
               </p>
               <p className="text-foreground/70 leading-relaxed">
-                Our community values the principles of mutual benefit, continuous improvement, and personal growth. Whether you&apos;re a complete beginner or an advanced practitioner, there&apos;s a place for you in our dojo.
+                Közösségünk a kölcsönös haszon, a folyamatos fejlődés és a személyes növekedés alapelveit értékeli. Akár teljesen kezdő vagy, akár haladó gyakorló, helyed van a dojónkban.
               </p>
             </div>
             <div className="space-y-8">
               {[
-                { title: 'Community-Driven', desc: 'Built by judokas, for judokas' },
-                { title: 'Tradition-Focused', desc: 'Honoring Hungarian judo heritage' },
-                { title: 'Education-First', desc: 'Sharing knowledge freely' },
-                { title: 'Inclusive', desc: 'Open to all ages and abilities' },
+                { title: 'Közösség által vezérelt', desc: 'Judokák által, judokáknak építve' },
+                { title: 'Hagyományközpontú', desc: 'A magyar judo örökségének tisztelete' },
+                { title: 'Oktatás az első helyen', desc: 'A tudás szabad megosztása' },
+                { title: 'Befogadó', desc: 'Nyitva minden korosztály és képesség előtt' },
               ].map((item, idx) => (
                 <div key={idx} className="flex gap-4">
                   <div className="w-8 h-8 bg-primary text-primary-foreground flex items-center justify-center font-bold rounded-full flex-shrink-0" />
@@ -106,20 +103,20 @@ export default function AboutPage() {
         {/* Values Section */}
         <section className="py-16 md:py-24 px-6 bg-muted/30">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Our Values</h2>
+            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Értékeink</h2>
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 {
-                  title: 'Respect',
-                  description: 'We honor the traditions of judo and the contributions of all who practice this art. Respect guides our interactions both on and off the mat.'
+                  title: 'Tisztelet',
+                  description: 'Tiszteljük a judo hagyományait és mindazok hozzájárulását, akik ezt a művészetet gyakorolják. A tisztelet vezérli kapcsolatainkat a tatamin és azon kívül egyaránt.'
                 },
                 {
-                  title: 'Excellence',
-                  description: 'We strive for continuous improvement in all aspects of judo. Excellence means pushing our limits while maintaining safety and integrity.'
+                  title: 'Kiválóság',
+                  description: 'Folyamatos fejlődésre törekszünk a judo minden területén. A kiválóság azt jelenti, hogy átlépjük határainkat, miközben megőrizzük a biztonságot és az integritást.'
                 },
                 {
-                  title: 'Community',
-                  description: 'We believe in the power of community. Together, we learn faster, achieve more, and create lasting friendships and bonds.'
+                  title: 'Közösség',
+                  description: 'Hiszünk a közösség erejében. Együtt gyorsabban tanulunk, többet érünk el, és tartós barátságokat és kötelékeket alakítunk ki.'
                 },
               ].map((value, idx) => (
                 <div key={idx} className="p-8 bg-background border border-border text-center">
@@ -134,12 +131,12 @@ export default function AboutPage() {
         {/* Contact Section */}
         <section className="py-16 md:py-24 px-6">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Get In Touch</h2>
-            
+            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Lépj kapcsolatba</h2>
+
             {submitted && (
               <div className="mb-8 p-6 bg-primary/10 border border-primary text-primary rounded">
-                <p className="font-semibold mb-2">Thank you for your message!</p>
-                <p className="text-sm">We&apos;ve received your inquiry and will get back to you soon.</p>
+                <p className="font-semibold mb-2">Köszönjük az üzenetedet!</p>
+                <p className="text-sm">Megkaptuk a megkeresésed, és hamarosan válaszolunk.</p>
               </div>
             )}
 
@@ -152,33 +149,33 @@ export default function AboutPage() {
 
               <div className="grid md:grid-cols-2 gap-6">
                 <div>
-                  <label className="block text-sm font-medium text-foreground mb-2">Name</label>
+                  <label className="block text-sm font-medium text-foreground mb-2">Név</label>
                   <input
                     type="text"
                     name="name"
                     value={formData.name}
                     onChange={handleChange}
                     className="w-full px-4 py-3 border border-border bg-background text-foreground placeholder-foreground/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
-                    placeholder="Your name"
+                    placeholder="A neved"
                     required
                   />
                 </div>
                 <div>
-                  <label className="block text-sm font-medium text-foreground mb-2">Email</label>
+                  <label className="block text-sm font-medium text-foreground mb-2">E-mail</label>
                   <input
                     type="email"
                     name="email"
                     value={formData.email}
                     onChange={handleChange}
                     className="w-full px-4 py-3 border border-border bg-background text-foreground placeholder-foreground/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
-                    placeholder="your@email.com"
+                    placeholder="te@email.com"
                     required
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-foreground mb-2">Subject</label>
+                <label className="block text-sm font-medium text-foreground mb-2">Tárgy</label>
                 <select
                   name="subject"
                   value={formData.subject}
@@ -186,24 +183,24 @@ export default function AboutPage() {
                   className="w-full px-4 py-3 border border-border bg-background text-foreground focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
                   required
                 >
-                  <option value="">Select a subject</option>
-                  <option value="inquiry">General Inquiry</option>
-                  <option value="training">Training Question</option>
-                  <option value="feedback">Feedback</option>
-                  <option value="partnership">Partnership Interest</option>
-                  <option value="other">Other</option>
+                  <option value="">Válassz tárgyat</option>
+                  <option value="inquiry">Általános érdeklődés</option>
+                  <option value="training">Edzéssel kapcsolatos kérdés</option>
+                  <option value="feedback">Visszajelzés</option>
+                  <option value="partnership">Partnerségi érdeklődés</option>
+                  <option value="other">Egyéb</option>
                 </select>
               </div>
 
               <div>
-                <label className="block text-sm font-medium text-foreground mb-2">Message</label>
+                <label className="block text-sm font-medium text-foreground mb-2">Üzenet</label>
                 <textarea
                   name="message"
                   value={formData.message}
                   onChange={handleChange}
                   rows={6}
                   className="w-full px-4 py-3 border border-border bg-background text-foreground placeholder-foreground/40 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary"
-                  placeholder="Your message..."
+                  placeholder="Az üzeneted..."
                   required
                 />
               </div>
@@ -212,23 +209,23 @@ export default function AboutPage() {
                 type="submit"
                 className="w-full px-8 py-3 bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-opacity"
               >
-                Send Message
+                Üzenet küldése
               </button>
             </form>
 
             <div className="mt-16 pt-12 border-t border-border">
-              <h3 className="text-2xl font-serif font-bold text-foreground mb-8">Get Involved</h3>
+              <h3 className="text-2xl font-serif font-bold text-foreground mb-8">Csatlakozz hozzánk</h3>
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
-                  <h4 className="font-semibold text-foreground mb-3">Learn Judo</h4>
+                  <h4 className="font-semibold text-foreground mb-3">Tanulj judot</h4>
                   <p className="text-foreground/70 leading-relaxed mb-4">
-                    Interested in starting your judo journey? Visit our blog for beginner guides and training tips. We welcome practitioners of all levels.
+                    Érdekel a judo világa? Látogasd meg a blogunkat kezdő útmutatókért és edzési tippekért. Minden szintű gyakorlót szívesen látunk.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-semibold text-foreground mb-3">Share Your Story</h4>
+                  <h4 className="font-semibold text-foreground mb-3">Oszd meg a történeted</h4>
                   <p className="text-foreground/70 leading-relaxed mb-4">
-                    Have a judo story to share? We&apos;d love to hear about your experiences, insights, and journey in this martial art.
+                    Van judo történeted, amit megosztanál? Szívesen hallanánk a tapasztalataidról, meglátásaidról és az utadról ebben a harcművészetben.
                   </p>
                 </div>
               </div>

@@ -120,13 +120,13 @@ export default function TechniquesPage() {
         {/* Learning Path */}
         <section className="py-16 md:py-24 px-6 bg-muted/30">
           <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Learning Path</h2>
+            <h2 className="text-3xl font-serif font-bold text-foreground mb-12">Tanulási útvonal</h2>
             <div className="space-y-6">
               {[
-                { title: 'Foundation', desc: 'Master basic grips, falling (ukemi), and fundamental throws like Seoi Nage and O Goshi.' },
-                { title: 'Intermediate', desc: 'Develop proficiency with leg techniques, combinations, and basic groundwork positions.' },
-                { title: 'Advanced', desc: 'Refine techniques for competition, understand positioning transitions, and develop personal style.' },
-                { title: 'Master Level', desc: 'Teach others, innovate within traditional forms, and deepen philosophical understanding.' },
+                { title: 'Alapok', desc: 'Sajátítsd el az alapvető fogásokat, az eséstechnikát (ukemi) és az alapvető dobásokat, mint a Seoi Nage és az O Goshi.' },
+                { title: 'Középhaladó', desc: 'Fejleszd a jártasságot a lábtechnikákban, a kombinációkban és az alapvető talajharci pozíciókban.' },
+                { title: 'Haladó', desc: 'Finomítsd a versenytechnikákat, értsd meg a pozícióváltásokat és alakítsd ki a személyes stílusodat.' },
+                { title: 'Mester szint', desc: 'Taníts másokat, újíts a hagyományos formákon belül, és mélyítsd el a filozófiai megértést.' },
               ].map((level, idx) => (
                 <div key={idx} className="flex gap-6">
                   <div className="w-8 h-8 bg-primary text-primary-foreground flex items-center justify-center font-bold rounded-full flex-shrink-0">
@@ -145,15 +145,15 @@ export default function TechniquesPage() {
         {/* CTA */}
         <section className="py-16 md:py-20 px-6 bg-primary text-primary-foreground">
           <div className="max-w-2xl mx-auto text-center">
-            <h2 className="text-3xl font-serif font-bold mb-4">Learn from Experts</h2>
+            <h2 className="text-3xl font-serif font-bold mb-4">Tanulj a szakértőktől</h2>
             <p className="mb-8 opacity-90">
-              Visit our blog for detailed articles on each technique and how to practice safely.
+              Látogasd meg a blogunkat részletes cikkekért az egyes technikákról és a biztonságos gyakorlásról.
             </p>
             <Link
               href="/blog?filter=Techniques"
               className="inline-block px-8 py-3 bg-primary-foreground text-primary font-semibold hover:opacity-90 transition-opacity"
             >
-              Read Technique Guides
+              Technikai útmutatók olvasása
             </Link>
           </div>
         </section>

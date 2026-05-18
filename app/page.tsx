@@ -39,7 +39,7 @@ export default function Home() {
               <div className="relative bg-accent/5 p-8 rounded-lg border border-border overflow-hidden">
                 <Image
                   src="/images/judo-hero.jpg"
-                  alt="Judo martial art practice"
+                  alt="Judo harcművészet gyakorlása"
                   width={500}
                   height={400}
                   className="rounded object-cover w-full h-80"

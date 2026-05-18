@@ -60,7 +60,7 @@ export default function BlogPage() {
             </h1>
 
             <p className="text-lg text-foreground/70 leading-relaxed">
-              Insights, technikák és történetek a
+              Meglátások, technikák és történetek a
               judo világából.
             </p>
           </div>
@@ -174,7 +174,7 @@ export default function BlogPage() {
                                 </div>
 
                                 <span className="text-primary text-sm font-medium group-hover:translate-x-2 transition-transform inline-block">
-                                  Read Article →
+                                  Cikk olvasása →
                                 </span>
                               </div>
                             </div>
