@@ -16,14 +16,14 @@ const techniques = [
     description: 'Fő Csípődobás',
     details: 'Klasszikus technika, ahol a judoka az ellenfelet a csípőjén át elhúzza. Bemutatja a minimális erő maximális hatásához szükséges alapelveit.',
     category: 'Állóharcok',
-    image: '/images/standing-techniques.jpg',
+    image: '/images/throws-article.jpg',
   },
   {
     name: 'Uchi Mata',
     description: 'Belső Comb Dobás',
     details: 'Sokoldalú dobás, amely különböző távolságokból végezhető. Kulcs az egyensúly és az idő megértéséhez a judo alapjainak elsajátításában.',
     category: 'Állóharcok',
-    image: '/images/standing-techniques.jpg',
+    image: '/images/health-benefits.jpg',
   },
   {
     name: 'Osoto Gari',
@@ -37,7 +37,7 @@ const techniques = [
     description: 'Fő Belső Betakarítás',
     details: 'Erős betakarító technika, amely kiváló idő és helyzeti készséget igényel. Gyakran használt fejlett kombinációkban.',
     category: 'Láb Technikák',
-    image: '/images/leg-techniques.jpg',
+    image: '/images/conditioning-article.jpg',
   },
   {
     name: 'Shio Gatame',
@@ -51,14 +51,14 @@ const techniques = [
     description: 'Sálfogás',
     details: 'Egy másik lényeges fogatási pozíció. Különféle dobásokból átfordítható, és rendkívül hatékony a versenyben.',
     category: 'Talajharcok',
-    image: '/images/groundwork-techniques.jpg',
+    image: '/images/groundwork-article.jpg',
   },
   {
     name: 'Juji Gatame',
     description: 'Kereszt Kar Zár',
     details: 'Karblokk behúzás a talajharcon. Bemutatja az ízületi zárások alapelveit és az irányítást.',
     category: 'Talajharcok',
-    image: '/images/groundwork-techniques.jpg',
+    image: '/images/belt-progression.jpg',
   },
 ]
 

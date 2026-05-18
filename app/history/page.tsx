@@ -33,13 +33,13 @@ export default function HistoryPage() {
                   year: '1911',
                   title: 'Judo Eléri Európát',
                   description: 'Japán mesterek utaztak Európába, hogy bemutassák a judot. A sport kezdett érdeklődést felkelteni Franciaország, Németország és más európai nemzetekben.',
-                  image: '/images/history-origin.jpg',
+                  image: '/images/philosophy-article.jpg',
                 },
                 {
                   year: '1920-1930',
                   title: 'A Judo Magyarországon Megjelenik',
                   description: 'Magyar lelkesedésű kezdtek edzésbe és saját megközelítéseket fejleszteni. A magyar tradició a technikára és az intézetesített edzésre helyezte a hangsúlyt.',
-                  image: '/images/history-olympics.jpg',
+                  image: '/images/philosophy-unique.jpg',
                 },
                 {
                   year: '1956',
@@ -51,7 +51,7 @@ export default function HistoryPage() {
                   year: '1964',
                   title: 'Judo Olimpiai Sportként',
                   description: 'A judo hivatalos olimpiai versenysportként debütált a tokiói Játékokon. Ez a pillanat a judot igaz globális sportossá alakította.',
-                  image: '/images/history-olympics.jpg',
+                  image: '/images/throws-article.jpg',
                 },
                 {
                   year: '1972',
@@ -63,7 +63,7 @@ export default function HistoryPage() {
                   year: '1992',
                   title: 'Női Judo az Olimpián',
                   description: 'A női judot végre beépítették az Olimpiai Játékokba Barcelonában. Ez egy jelentős mérföldkő volt a nemek közötti egyenlőségért a sportban.',
-                  image: '/images/competition-article.jpg',
+                  image: '/images/mental-preparation.jpg',
                 },
                 {
                   year: 'Mai Nap',

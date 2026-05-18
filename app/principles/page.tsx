@@ -99,7 +99,7 @@ This mindset prevents complacency and keeps practitioners engaged throughout the
                 {
                   title: 'Self-Control and Mental Strength',
                   description: 'Seishin',
-                  image: '/images/principles-discipline.jpg',
+                  image: '/images/conditioning-unique.jpg',
                   content: `Judo develops mental toughness and emotional regulation. Through facing challenges and overcoming fears, practitioners build psychological resilience.
                   
 In practice, this means:
@@ -129,7 +129,7 @@ Strong community creates environments where people feel valued and motivated to 
                 {
                   title: 'Humility Before Nature and Others',
                   description: 'Yawara',
-                  image: '/images/principles-respect.jpg',
+                  image: '/images/kids-judo-article.jpg',
                   content: `Understanding the limitations of technique and accepting that mastery is endless. True strength comes from humility, not arrogance.
                   
 In practice, this means:
